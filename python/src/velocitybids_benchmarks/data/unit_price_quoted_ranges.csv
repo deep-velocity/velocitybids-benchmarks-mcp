@@ -1,0 +1,15 @@
+label,key,category,unit,published,solicitations,awards,bids,distinct_buyers,distinct_responding_firms,p25,median,p75,top_buyer_share_of_awards,top_source_share,top_solicitation_share_of_bids,starred,suppressed_reason
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",aggregate_cy,Aggregate base and stone,cubic yard,True,118,118,930,60,406,70.0,110.0,200.0,7.6,7.6,4.8,False,
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",aggregate_ton,Aggregate base and stone,ton,True,107,107,809,53,362,48.5,76.5,120.0,10.3,10.3,6.9,False,
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",asphalt_paving_sy,Asphalt paving,square yard,False,85,85,619,49,282,,,,11.8,11.8,8.9,,below_award_floor
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",asphalt_paving_ton,Asphalt paving,ton,True,284,284,3397,91,724,130.0,178.0,280.0,6.7,6.7,4.2,False,
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",concrete_cy,Concrete,cubic yard,False,83,83,1128,45,314,,,,10.8,10.8,14.6,,below_award_floor
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",curb_and_gutter,Concrete curb (with or without gutter),linear foot,True,240,240,2527,89,698,40.0,55.8,84.2,6.7,6.7,3.9,False,
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",excavation_cy,Excavation,cubic yard,True,213,213,1477,73,619,33.0,60.0,123.0,6.1,6.1,2.8,False,
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",fencing,Fencing,linear foot,False,82,82,696,56,334,,,,4.9,4.9,13.6,,below_award_floor
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",labor_hour,Labor rates,hour,True,222,222,2338,63,541,90.0,135.0,195.0,25.2,25.2,14.1,True,
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",milling_sy,Asphalt milling,square yard,True,125,125,1034,63,379,3.05,5.0,12.97,11.2,11.2,6.1,False,
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",sidewalk_sf,Concrete sidewalk,square foot,True,129,129,1011,54,420,12.7,17.5,27.0,9.3,9.3,6.5,False,
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",sidewalk_sy,Concrete sidewalk,square yard,True,104,104,704,46,342,75.0,105.0,141.76,14.4,14.4,9.1,False,
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",silt_fence,Silt fence,linear foot,False,84,84,474,39,275,,,,8.3,8.3,7.6,,below_award_floor
+"All bids on awarded items (quoted market range across bidders, not winning bid only)",thermoplastic_marking,"Thermoplastic pavement marking (4"" to 6"" stripe)",linear foot,True,102,102,1437,50,323,1.0,1.65,3.4,8.8,8.8,7.7,False,

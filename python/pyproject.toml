@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "velocitybids-benchmarks"
+version = "0.1.0"
+description = "Python API and CLI for VelocityBids public bid benchmarks: state DOT bid-tab portals, pay-item unit-price IQRs, response windows and public portals (bundled CC BY 4.0 data, zero dependencies)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-DATA"]
+authors = [{ name = "Colton Heil", email = "colton@deepvelocity.ai" }]
+keywords = ["public-procurement", "government-contracting", "dot", "construction", "bid-tabs", "unit-prices", "open-data", "mcp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.velocitybids.ai/unit-prices"
+Repository = "https://github.com/deep-velocity/velocitybids-benchmarks-mcp"
+Issues = "https://github.com/deep-velocity/velocitybids-benchmarks-mcp/issues"
+Dataset = "https://github.com/deep-velocity/public-bid-benchmarks"
+
+[project.scripts]
+velocitybids-benchmarks = "velocitybids_benchmarks.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+velocitybids_benchmarks = ["data/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

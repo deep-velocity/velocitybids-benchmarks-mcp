@@ -1,0 +1,57 @@
+{
+  "name": "velocitybids-benchmarks-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for VelocityBids public bid benchmarks: state DOT bid-tab portals, pay-item unit-price IQRs, solicitation response windows, and public procurement portals. Bundled CC BY 4.0 data, zero network calls.",
+  "mcpName": "io.github.deep-velocity/velocitybids-benchmarks-mcp",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "velocitybids-benchmarks-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE",
+    "LICENSE-DATA"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/postbuild.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test",
+    "sync-data": "node scripts/sync-data.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "public-procurement",
+    "government-contracting",
+    "dot",
+    "construction",
+    "bid-tabs",
+    "unit-prices",
+    "open-data"
+  ],
+  "homepage": "https://www.velocitybids.ai/unit-prices",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp/issues"
+  },
+  "author": "Colton Heil <colton@deepvelocity.ai>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}

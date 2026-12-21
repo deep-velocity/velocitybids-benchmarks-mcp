@@ -1,0 +1,31 @@
+name,state,kind,url,verified_on,http_status,final_host
+Colorado VSS,CO,statewide portal,https://prd.co.cgiadvantage.com/PRDVSS1X1/Advantage4,2026-12-02,200,prd.co.cgiadvantage.com
+Delaware bids,DE,statewide portal,https://mmp.delaware.gov/Bids/,2026-12-02,200,mmp.delaware.gov
+Florida DOT public advertisements,FL,state transportation,https://pdaexternal.fdot.gov/Pub/AdvertisementPublic/AllAdDetail/PS/A,2026-12-02,200,pdaexternal.fdot.gov
+Florida Vendor Bid System,FL,statewide portal,https://vendor.myfloridamarketplace.com/search/bids,2026-12-02,200,vendor.myfloridamarketplace.com
+Hawaii HANDS,HI,statewide portal,https://hands.ehawaii.gov/hands/opportunities,2026-12-02,200,hands.ehawaii.gov
+Hawaii HIePRO,HI,statewide portal,https://hiepro.ehawaii.gov/,2026-12-02,200,hiepro.ehawaii.gov
+Idaho Transportation Department contractor bidding,ID,state transportation,https://itd.idaho.gov/contractor-bidding/,2026-12-02,200,itd.idaho.gov
+Illinois BidBuy,IL,statewide portal,https://www.bidbuy.illinois.gov/,2026-12-02,200,www.bidbuy.illinois.gov
+INDOT bid viewer,IN,state transportation,https://erms12c.indot.in.gov/INDOTBidViewer/BidOpportunities.aspx,2026-12-02,200,erms12c.indot.in.gov
+Indiana IDOA current business opportunities,IN,statewide portal,https://www.in.gov/idoa/procurement/current-business-opportunities/,2026-12-02,200,www.in.gov
+Kentucky eMARS vendor self-service,KY,statewide portal,https://vss.ky.gov/vssprod-ext/Advantage4,2026-12-02,200,vss.ky.gov
+Louisiana LaPAC,LA,statewide portal,https://wwwcfprd.doa.louisiana.gov/osp/lapac/pubMain.cfm,2026-12-02,200,wwwcfprd.doa.louisiana.gov
+Michigan SIGMA Vendor Self-Service,MI,statewide portal,https://sigma.michigan.gov/PRDVSS1X1/Advantage4,2026-12-02,200,sigma.michigan.gov
+MissouriBUYS,MO,statewide portal,https://missouribuys.mo.gov/bid-board/movers,2026-12-02,200,missouribuys.mo.gov
+Mississippi DOT bid system,MS,state transportation,https://mdot.ms.gov/Applications/BidSystem/CurrentLetting.aspx,2026-12-02,200,mdot.ms.gov
+North Carolina eVP,NC,statewide portal,https://evp.nc.gov/solicitations/,2026-12-02,200,evp.nc.gov
+Nebraska state purchasing bureau bid opportunities,NE,statewide portal,https://das.nebraska.gov/materiel/bid-opportunities.html,2026-12-02,200,das.nebraska.gov
+NJSTART,NJ,statewide portal,https://njstart.gov/,2026-12-02,200,www.njstart.gov
+Nevada ePro,NV,statewide portal,https://nevadaepro.com/,2026-12-02,200,nevadaepro.com
+OregonBuys,OR,statewide portal,https://oregonbuys.gov/,2026-12-02,200,oregonbuys.gov
+Pennsylvania eMarketplace,PA,statewide portal,https://www.emarketplace.state.pa.us/Search.aspx,2026-12-02,200,www.emarketplace.state.pa.us
+Philadelphia PHLContracts,PA,city portal,https://www.phlcontracts.phila.gov/,2026-12-02,200,www.phlcontracts.phila.gov
+Rhode Island purchasing bid search,RI,statewide portal,https://purchasing.ri.gov/bidding/ExternalBidSearch.aspx,2026-12-02,200,purchasing.ri.gov
+South Carolina Business Opportunities,SC,statewide portal,https://procurement.sc.gov/,2026-12-02,200,procurement.sc.gov
+South Dakota DOT bid lettings,SD,state transportation,https://apps.sd.gov/hc65bidletting/ebslettings1.aspx,2026-12-02,200,apps.sd.gov
+Vermont Business Registry bid board,VT,statewide portal,https://www.vermontbusinessregistry.com/bidsearch.aspx?type=1,2026-12-02,200,www.vermontbusinessregistry.com
+Washington WEBS,WA,statewide portal,https://pr-webs-vendor.des.wa.gov/BidCalendar.aspx,2026-12-02,200,pr-webs-vendor.des.wa.gov
+DemandStar,,multi-buyer platform,https://www.demandstar.com/,2026-12-02,200,network.demandstar.com
+Public Purchase,,multi-buyer platform,https://www.publicpurchase.com/,2026-12-02,200,www.publicpurchase.com
+VendorLink,,multi-buyer platform,https://www.myvendorlink.com/,2026-12-02,200,www.myvendorlink.com

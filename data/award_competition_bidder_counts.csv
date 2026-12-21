@@ -1,0 +1,81 @@
+group,key,name,published,solicitations,awards,median_bidders,share_1,share_2-3,share_4-6,share_7+,top_source_share,top_buyer_share_of_awards,one_source_dominates,leave_one_out_unstable,suppressed_reason
+overall,all,All cleared state and local solicitations,True,5205,3674,4.0,15.9,32.9,27.2,24.0,5.3,6.2,False,False,
+byBuyerType,airport,Airports,False,35,30,,,,,,94.3,93.3,,,below_award_floor
+byBuyerType,county,Counties,True,1286,834,3.0,15.8,36.7,31.5,16.0,13.8,14.7,False,False,
+byBuyerType,higher_education,Colleges and universities,False,103,95,,,,,,13.6,14.7,,,below_award_floor
+byBuyerType,housing_authority,Housing authorities,False,4,3,,,,,,75.0,66.7,,,below_award_floor
+byBuyerType,municipality,Cities and towns,True,2651,2121,3.0,17.2,34.5,28.5,19.8,9.0,10.8,False,False,
+byBuyerType,school_district,School districts,False,206,97,,,,,,20.4,19.6,,,below_award_floor
+byBuyerType,special_district,Special districts,False,69,60,,,,,,46.4,48.3,,,below_award_floor
+byBuyerType,state,State agencies,True,160,148,2.0,21.2,42.5,25.0,11.2,43.8,46.6,False,False,
+byBuyerType,transit,Transit agencies,False,429,50,,,,,,64.6,50.0,,,below_award_floor
+byBuyerType,utility,Utilities,True,174,148,3.0,20.1,48.3,25.9,5.7,23.0,20.9,False,False,
+byState,AK,Alaska,False,1,1,,,,,,100.0,100.0,,,below_award_floor
+byState,AL,Alabama,False,2,2,,,,,,100.0,100.0,,,below_award_floor
+byState,AR,Arkansas,False,15,0,,,,,,100.0,0.0,,,below_award_floor
+byState,AZ,Arizona,True,181,134,3.0,15.5,35.9,28.7,19.9,28.2,23.9,False,False,
+byState,CA,California,True,999,754,4.0,13.7,28.4,26.6,31.2,23.8,30.4,False,False,
+byState,CO,Colorado,False,20,17,,,,,,50.0,52.9,,,below_award_floor
+byState,CT,Connecticut,False,132,101,,,,,,30.3,33.7,,,below_solicitation_floor
+byState,FL,Florida,True,1011,850,4.0,11.9,30.4,32.5,25.2,20.0,22.0,False,False,
+byState,GA,Georgia,False,60,57,,,,,,45.0,45.6,,,below_award_floor
+byState,ID,Idaho,False,10,8,,,,,,100.0,100.0,,,below_award_floor
+byState,IL,Illinois,True,198,182,3.0,17.2,38.9,27.8,16.2,38.4,38.5,False,False,
+byState,IN,Indiana,False,43,38,,,,,,37.2,39.5,,,below_award_floor
+byState,KS,Kansas,False,32,26,,,,,,100.0,100.0,,,below_award_floor
+byState,KY,Kentucky,False,89,61,,,,,,39.3,45.9,,,below_award_floor
+byState,MA,Massachusetts,False,182,122,,,,,,69.2,63.9,,,one_buyer_supplies_half
+byState,MD,Maryland,False,139,119,,,,,,35.3,35.3,,,below_solicitation_floor
+byState,MI,Michigan,False,11,4,,,,,,100.0,100.0,,,below_award_floor
+byState,MN,Minnesota,False,2,2,,,,,,100.0,100.0,,,below_award_floor
+byState,MO,Missouri,False,38,14,,,,,,100.0,100.0,,,below_award_floor
+byState,MS,Mississippi,False,5,5,,,,,,100.0,100.0,,,below_award_floor
+byState,NC,North Carolina,True,415,345,3.0,20.7,37.3,24.1,17.8,16.9,20.0,False,False,
+byState,NE,Nebraska,False,1,0,,,,,,100.0,0.0,,,below_award_floor
+byState,NH,New Hampshire,False,48,38,,,,,,64.6,68.4,,,below_award_floor
+byState,NJ,New Jersey,True,517,247,3.0,27.1,35.6,23.0,14.3,34.2,21.9,False,False,
+byState,NM,New Mexico,False,43,28,,,,,,34.9,39.3,,,below_award_floor
+byState,NY,New York,False,102,30,,,,,,49.0,60.0,,,below_award_floor
+byState,OH,Ohio,False,353,65,,,,,,78.5,38.5,,,below_award_floor
+byState,OR,Oregon,False,8,6,,,,,,50.0,50.0,,,below_award_floor
+byState,PA,Pennsylvania,False,29,10,,,,,,37.9,60.0,,,below_award_floor
+byState,SC,South Carolina,False,69,62,,,,,,43.5,43.5,,,below_award_floor
+byState,TN,Tennessee,False,5,4,,,,,,100.0,100.0,,,below_award_floor
+byState,TX,Texas,False,95,39,,,,,,23.2,51.3,,,below_award_floor
+byState,VA,Virginia,True,218,183,3.0,14.7,42.2,35.8,7.3,32.1,32.8,False,False,
+byState,WA,Washington,False,65,62,,,,,,76.9,80.6,,,below_award_floor
+byState,WI,Wisconsin,False,28,25,,,,,,100.0,100.0,,,below_award_floor
+byState,WY,Wyoming,False,39,33,,,,,,100.0,100.0,,,below_award_floor
+byTrade,architecture_engineering,Architecture and engineering,False,2,2,,,,,,50.0,50.0,,,below_award_floor
+byTrade,building_construction_renovation,Building construction and renovation,False,5,5,,,,,,20.0,20.0,,,below_award_floor
+byTrade,communications_marketing_print,"Communications, marketing and print",False,5,1,,,,,,40.0,100.0,,,below_award_floor
+byTrade,cybersecurity,cybersecurity,False,3,3,,,,,,66.7,66.7,,,below_award_floor
+byTrade,energy_utility_infrastructure,energy_utility_infrastructure,False,4,3,,,,,,75.0,66.7,,,below_award_floor
+byTrade,environmental_remediation,environmental_remediation,False,1,1,,,,,,100.0,100.0,,,below_award_floor
+byTrade,event_venue_hospitality,event_venue_hospitality,False,2,1,,,,,,100.0,100.0,,,below_award_floor
+byTrade,facilities_maintenance,Facilities maintenance,False,10,9,,,,,,20.0,11.1,,,below_award_floor
+byTrade,financial_legal_administrative,"Financial, legal and administrative",False,2,2,,,,,,50.0,50.0,,,below_award_floor
+byTrade,fleet_equipment_maintenance,Fleet and equipment maintenance,False,6,4,,,,,,33.3,25.0,,,below_award_floor
+byTrade,food_catering,food_catering,False,3,3,,,,,,100.0,100.0,,,below_award_floor
+byTrade,furniture_interior_equipment,furniture_interior_equipment,False,2,2,,,,,,50.0,50.0,,,below_award_floor
+byTrade,health_human_services,Health and human services,False,2,1,,,,,,50.0,100.0,,,below_award_floor
+byTrade,heavy_industrial_equipment,heavy_industrial_equipment,False,2,2,,,,,,100.0,100.0,,,below_award_floor
+byTrade,hvac_mechanical,HVAC and mechanical,False,3,2,,,,,,33.3,50.0,,,below_award_floor
+byTrade,industrial_parts_materials,Industrial parts and materials,False,22,10,,,,,,27.3,30.0,,,below_award_floor
+byTrade,it_hardware_telecom,IT hardware and telecommunications,False,6,6,,,,,,33.3,66.7,,,below_award_floor
+byTrade,landscaping_grounds,Landscaping and grounds,False,5,4,,,,,,20.0,25.0,,,below_award_floor
+byTrade,office_general_supplies,office_general_supplies,False,5,2,,,,,,40.0,50.0,,,below_award_floor
+byTrade,other_equipment_materials,other_equipment_materials,False,8,8,,,,,,25.0,25.0,,,below_award_floor
+byTrade,other_operational_services,other_operational_services,False,1,1,,,,,,100.0,100.0,,,below_award_floor
+byTrade,power_generation_backup,power_generation_backup,False,3,2,,,,,,33.3,50.0,,,below_award_floor
+byTrade,professional_consulting,Professional consulting,False,1,1,,,,,,100.0,100.0,,,below_award_floor
+byTrade,public_safety_emergency_services,public_safety_emergency_services,False,1,1,,,,,,100.0,100.0,,,below_award_floor
+byTrade,roads_bridges_transport_infrastructure,"Roads, bridges and transport infrastructure",False,12,11,,,,,,16.7,18.2,,,below_award_floor
+byTrade,roofing_building_envelope,Roofing and building envelope,False,4,4,,,,,,25.0,25.0,,,below_award_floor
+byTrade,safety_security_equipment,safety_security_equipment,False,6,6,,,,,,33.3,33.3,,,below_award_floor
+byTrade,site_civil_utilities,"Site, civil and utilities",False,7,4,,,,,,28.6,25.0,,,below_award_floor
+byTrade,software_data_cloud,"Software, data and cloud",False,2,2,,,,,,50.0,50.0,,,below_award_floor
+byTrade,transportation_logistics,transportation_logistics,False,1,0,,,,,,100.0,0.0,,,below_award_floor
+byTrade,vehicles_fleet,vehicles_fleet,False,7,5,,,,,,85.7,80.0,,,below_award_floor
+byTrade,waste_environmental_services,Waste and environmental services,False,3,3,,,,,,33.3,33.3,,,below_award_floor
+byTrade,water_wastewater_infrastructure,Water and wastewater infrastructure,False,9,8,,,,,,11.1,12.5,,,below_award_floor

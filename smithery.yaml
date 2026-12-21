@@ -1,0 +1,17 @@
+# Smithery config: https://smithery.ai/docs/build/project-config
+runtime: "container"
+build:
+  dockerfile: "Dockerfile"
+  dockerBuildPath: "."
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["dist/index.js"]
+    })
+  exampleConfig: {}
