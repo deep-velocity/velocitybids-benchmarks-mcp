@@ -3,6 +3,7 @@
 [![CI](https://github.com/deep-velocity/velocitybids-benchmarks-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/deep-velocity/velocitybids-benchmarks-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
+[![Glama MCP Server](https://glama.ai/mcp/servers/deep-velocity/velocitybids-benchmarks-mcp/badges/score.svg)](https://glama.ai/mcp/servers/deep-velocity/velocitybids-benchmarks-mcp)
 
 An offline, read-only [Model Context Protocol](https://modelcontextprotocol.io) server (plus a zero-dependency Python CLI) that gives AI assistants real **US public-procurement benchmarks** from [VelocityBids](https://www.velocitybids.ai):
 
@@ -12,6 +13,13 @@ An offline, read-only [Model Context Protocol](https://modelcontextprotocol.io) 
 - a verified directory of **public procurement portals**.
 
 All data is bundled in the package (CC BY 4.0). The server makes **no network calls** and exposes **read-only** tools.
+
+## Try it on Glama
+
+You can view this server on the [Glama MCP server directory](https://glama.ai/mcp/servers/deep-velocity/velocitybids-benchmarks-mcp) before installing it locally to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Quick start
 
