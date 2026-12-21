@@ -132,5 +132,5 @@ Registry metadata: [`server.json`](server.json) (official MCP Registry), [`glama
 
 ## License
 
-- **Code:** [MIT](LICENSE).
-- **Data:** [CC BY 4.0](LICENSE-DATA). Please attribute as *"VelocityBids public bid benchmarks, https://www.velocitybids.ai"*.
+- **Code:** [MIT](LICENSE). This covers the source code only.
+- **Data:** the bundled CSVs (`data/` and `python/src/velocitybids_benchmarks/data/`) are [CC BY 4.0](LICENSE-DATA). Please attribute as *"VelocityBids public bid benchmarks, https://www.velocitybids.ai"*.
