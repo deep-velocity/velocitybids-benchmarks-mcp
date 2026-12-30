@@ -1,0 +1,27 @@
+name: Publish MCP bundle
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check release and publish
+        run: |
+          set -euo pipefail
+          url=$(jq -r '.packages[0].identifier' server.json)
+          version=$(jq -r '.version' server.json)
+          test "$url" = "https://github.com/$GITHUB_REPOSITORY/releases/download/v$version/velocitybids-benchmarks-mcp.mcpb"
+          curl -fsSL "$url" -o release.mcpb
+          echo "$(jq -r '.packages[0].fileSha256' server.json)  release.mcpb" | sha256sum -c -
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.63/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo "f941fe70294f400d98705b584c889d68172409eca22b392cc1e0a59eaf2ae043  publisher.tar.gz" | sha256sum -c -
+          tar -xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate server.json --offline
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
