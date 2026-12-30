@@ -1,4 +1,6 @@
 # VelocityBids public bid benchmarks
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-deep-velocity-velocitybids-benchmarks-mcp-0024327c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-deep-velocity-velocitybids-benchmarks-mcp-0024327c)
+
 
 Find a state DOT bid tab, compare historical pay-item prices or check how long public bids stayed open. The server reads local CSV files. It needs no account or API key.
 
