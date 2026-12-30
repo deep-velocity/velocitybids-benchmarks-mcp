@@ -13,7 +13,7 @@
     {
       "registryType": "mcpb",
       "identifier": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp/releases/download/v0.2.0/velocitybids-benchmarks-mcp.mcpb",
-      "fileSha256": "8f0257be2c07eda0c43fe64f72557b2428ffc93617853bd5bbf3b961a672c8bb",
+      "fileSha256": "e40cccf88ce9b91f44f5efbb467488fb7d8c257f60730c8b57a2b8e826e990e1",
       "transport": {
         "type": "stdio"
       }
