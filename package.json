@@ -1,7 +1,7 @@
 {
-  "name": "velocitybids-benchmarks-mcp",
-  "version": "0.1.0",
-  "description": "Read-only MCP server for VelocityBids public bid benchmarks: state DOT bid-tab portals, pay-item unit-price IQRs, solicitation response windows, and public procurement portals. Bundled CC BY 4.0 data, zero network calls.",
+  "name": "@velocitybids/benchmarks-mcp",
+  "version": "0.2.0",
+  "description": "Look up US state DOT bid tabs, historical pay-item prices, response windows and public procurement portals over MCP.",
   "mcpName": "io.github.deep-velocity/velocitybids-benchmarks-mcp",
   "type": "module",
   "main": "dist/server.js",
@@ -53,5 +53,8 @@
   "devDependencies": {
     "@types/node": "^22.20.8",
     "typescript": "^5.9.3"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

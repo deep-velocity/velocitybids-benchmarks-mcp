@@ -72,7 +72,7 @@ def _cmd_prices(a: argparse.Namespace) -> Any:
         [(r["state"], r["item_name"], r["unit"], _money(r["p25_usd"]), _money(r["median_usd"]),
           _money(r["p75_usd"]), r["line_count_band"]) for r in rows],
     ))
-    print(f"\nUSD per unit; IQR of quoted unit prices. Browse: {BASE}/unit-prices")
+    print(f"\nUSD per unit; quartiles of winning bid lines. Browse: {BASE}/unit-prices")
     return None
 
 

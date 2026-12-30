@@ -4,7 +4,7 @@ import { dirname, join } from "node:path";
 
 /** Attribution that must travel with any redistributed benchmark output (CC BY 4.0). */
 export const ATTRIBUTION =
-  "Data: VelocityBids public bid benchmarks (https://www.velocitybids.ai), licensed CC BY 4.0. Medians/IQRs describe quoted market ranges from public solicitations, not guaranteed prices.";
+  "Data: VelocityBids public bid benchmarks (https://www.velocitybids.ai), licensed CC BY 4.0. Historical observations only.";
 
 export const LINKS = {
   home: "https://www.velocitybids.ai",
@@ -264,7 +264,7 @@ export function lookupUnitPriceBenchmark(input: {
     results: rows.slice(0, limit).map(toPrice),
     notes,
     interpretation:
-      "p25/median/p75 are the interquartile range of quoted unit prices (USD per unit) across public state DOT bid tabs over the stated period; line_count_band shows how many line items support each row.",
+      "The quartiles and median describe winning bid lines in USD per unit. line_count_band gives the sample size range. states_reporting counts states before publication thresholds.",
     browse_url: LINKS.unitPrices,
     attribution: ATTRIBUTION,
   };

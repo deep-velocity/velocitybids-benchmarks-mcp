@@ -11,8 +11,7 @@ from typing import Any
 
 ATTRIBUTION = (
     "Data: VelocityBids public bid benchmarks (https://www.velocitybids.ai), "
-    "licensed CC BY 4.0. Medians/IQRs describe quoted market ranges from public "
-    "solicitations, not guaranteed prices."
+    "licensed CC BY 4.0. Historical observations only."
 )
 
 DATASETS = (

@@ -1,11 +1,11 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "velocitybids-benchmarks"
-version = "0.1.0"
-description = "Python API and CLI for VelocityBids public bid benchmarks: state DOT bid-tab portals, pay-item unit-price IQRs, response windows and public portals (bundled CC BY 4.0 data, zero dependencies)."
+name = "velocitybids-dot-prices"
+version = "0.2.0"
+description = "Read state DOT low-bid unit prices and public bid benchmarks from bundled CSV files."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"

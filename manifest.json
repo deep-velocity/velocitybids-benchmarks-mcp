@@ -1,0 +1,21 @@
+{
+  "manifest_version": "0.3",
+  "name": "velocitybids-benchmarks-mcp",
+  "display_name": "VelocityBids Public Bid Benchmarks",
+  "version": "0.2.0",
+  "description": "Look up state DOT bid tabs, historical unit prices, response windows and public purchasing portals.",
+  "author": {"name": "DeepVelocity, Inc.", "url": "https://www.velocitybids.ai"},
+  "repository": {"type": "git", "url": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp"},
+  "server": {
+    "type": "node",
+    "entry_point": "dist/index.js",
+    "mcp_config": {"command": "node", "args": ["${__dirname}/dist/index.js"]}
+  },
+  "tools": [
+    {"name": "lookup_dot_bid_tabs", "description": "Find the official bid tab page for a state DOT."},
+    {"name": "lookup_unit_price_benchmark", "description": "Compare low-bid unit prices by state and pay item."},
+    {"name": "lookup_response_window", "description": "Check days from posting to deadline."},
+    {"name": "list_public_portals", "description": "Find public procurement portals by state or keyword."}
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "velocitybids-benchmarks",
+  "version": "0.2.0",
+  "description": "Find state DOT bid tabs, compare pay-item prices and check public bid response times.",
+  "mcpServers": {
+    "velocitybids-benchmarks": {
+      "command": "npx",
+      "args": ["-y", "https://github.com/deep-velocity/velocitybids-benchmarks-mcp/releases/download/v0.2.0/velocitybids-benchmarks-mcp-0.2.0.tgz"]
+    }
+  }
+}

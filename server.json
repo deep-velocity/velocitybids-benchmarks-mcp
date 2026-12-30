@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.deep-velocity/velocitybids-benchmarks-mcp",
-  "description": "Read-only US public bid benchmarks: DOT bid-tab portals, unit-price IQRs, response windows.",
+  "description": "Look up state DOT bid tabs, low-bid unit prices, response windows and procurement portals.",
   "title": "VelocityBids Public Bid Benchmarks",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "websiteUrl": "https://www.velocitybids.ai/unit-prices",
   "repository": {
     "url": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp",
@@ -11,12 +11,12 @@
   },
   "packages": [
     {
-      "registryType": "npm",
-      "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "velocitybids-benchmarks-mcp",
-      "version": "0.1.0",
-      "runtimeHint": "npx",
-      "transport": { "type": "stdio" }
+      "registryType": "mcpb",
+      "identifier": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp/releases/download/v0.2.0/velocitybids-benchmarks-mcp.mcpb",
+      "fileSha256": "8f0257be2c07eda0c43fe64f72557b2428ffc93617853bd5bbf3b961a672c8bb",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
